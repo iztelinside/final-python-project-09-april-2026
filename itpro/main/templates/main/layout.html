@@ -1,0 +1,32 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <title>{% block text %}{% endblock %}</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="{% static 'main/css/main.css'%}">
+
+    <link rel="stylesheet" href="">
+</head>
+<body>
+<aside>
+    <img src="{% static 'main/images/hand.svg'%}" alt="Logo" class="img">
+    <div class="logo">Web Python</div>
+    <h3>Navigation</h3>
+    <ul>
+        <a href="{% url 'index' %}" class="main"><li><i class="fa-solid fa-house"></i>  Main Page</li></a>
+        <a href="{% url 'about' %}" class="about"><li><i class="fa-solid fa-check"></i>  About Page</li></a>
+        <a href="" class="contacts"><li><i class="fa-solid fa-music"></i> Contacts</li></a>
+
+    </ul>
+</aside>
+<main>
+    {% block content %}
+    {% endblock %}
+</main>
+
+
+</body>
+</html>

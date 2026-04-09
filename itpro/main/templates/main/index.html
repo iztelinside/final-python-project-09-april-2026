@@ -1,0 +1,15 @@
+{% extends "main/layout.html" %}
+
+{% block text %}{{ title }}{% endblock %}
+{% block content %}
+<div class="features">
+    <h2>{{ title }}</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquid aut beatae excepturi illo quod saepe!</p>
+    <button class="btn btn-warning" onclick="window.location.href = 'http://127.0.0.1:8000/about/'">About Page</button>
+
+    {% for element in values %}
+        <h6>{{ element}}</h6>
+    {% endfor %}
+</div>
+
+{% endblock %}

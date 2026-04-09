@@ -1,0 +1,83 @@
+/*h1,h2,p{*/
+/*    background-color: #006b1b;*/
+/*}*/
+body{
+    /*background-color: #130a0a;*/
+    background: #ffff
+}
+aside{
+    background-color: #1b1b1b;
+    width: 20%;
+    padding: 30px;
+    height: 100vh;
+    color: white;
+    border-right: 5px solid #4d4d4d;
+    float: left;
+
+}
+btn btn-warning{
+
+}
+.aside__web{
+    background-color: white;
+    display: block;
+    border: red solid 5px;
+    width: 200px;
+    height: 200px;
+}
+.img{
+    width: 80px;
+    margin: 10px;
+    background-color: #ffffff;
+    border-radius: 45%;
+
+}
+
+.logo{
+    font-size: 40px;
+    margin-left: 10px;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-right: 100px;
+    align-items: center;
+    color: #ecf6ff;
+    float: right;
+}
+.logo::first-letter {
+    color: red;
+    font-weight: bold;
+}
+aside h3{
+    margin-top: 50px;
+    font-size: 28px;
+}
+
+aside ul{
+    list-style: none;
+}
+aside ul li{
+    color: #fff6f6;
+    display: block;
+    margin-top: 15px;
+    transition: transform .6s ease;
+}
+aside ul li:hover, aside ul a:hover{
+    color: #4ac1f7;
+    text-decoration: none;
+    transform: scale(1.05);
+}
+main .features{
+    float: left;
+    color: black;
+    margin-top: 50px;
+    text-align: center;
+    width: 75%;
+}
+main .features h1{
+    font-size: 40px;
+}
+main .features p{
+    max-width: 350px;
+    margin: 20px auto;
+
+}
