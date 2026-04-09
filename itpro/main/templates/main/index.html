@@ -10,6 +10,17 @@
     {% for element in values %}
         <h6>{{ element}}</h6>
     {% endfor %}
+    {% for index in carObj %}
+        {% if index == True %}
+           <h6>  {{ index }} </h6>
+        {% endif %}
+        {% if index > 4 %}
+           <h6>  {{ index }} </h6>
+        {% endif %}
+        <h6>{{ index }}</h6>
+    {% endfor %}
+    {{ carObj.model }}
+
 </div>
 
 {% endblock %}
